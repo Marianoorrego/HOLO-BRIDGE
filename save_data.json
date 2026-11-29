@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "levels": {
+    "1": {
+      "completed": false,
+      "stars": 0,
+      "best_score": 0,
+      "best_gems": 0
+    },
+    "2": {
+      "completed": false,
+      "stars": 0,
+      "best_score": 0,
+      "best_gems": 0
+    },
+    "3": {
+      "completed": false,
+      "stars": 0,
+      "best_score": 0,
+      "best_gems": 0
+    },
+    "4": {
+      "completed": false,
+      "stars": 0,
+      "best_score": 0,
+      "best_gems": 0
+    },
+    "5": {
+      "completed": false,
+      "stars": 0,
+      "best_score": 0,
+      "best_gems": 0
+    },
+    "6": {
+      "completed": false,
+      "stars": 0,
+      "best_score": 0,
+      "best_gems": 0
+    },
+    "7": {
+      "completed": false,
+      "stars": 0,
+      "best_score": 0,
+      "best_gems": 0
+    },
+    "8": {
+      "completed": false,
+      "stars": 0,
+      "best_score": 0,
+      "best_gems": 0
+    }
+  },
+  "muted": false
+}
